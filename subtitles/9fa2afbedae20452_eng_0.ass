@@ -1,0 +1,372 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.72,0:00:16.48,Default,,0,0,0,,[cell phone rings]
+Dialogue: 0,0:00:16.56,0:00:17.52,Default,,0,0,0,,Hello? Yeah.
+Dialogue: 0,0:00:21.00,0:00:23.80,Default,,0,0,0,,Our city is the\Ngreatest city ever.
+Dialogue: 0,0:00:23.88,0:00:25.28,Default,,0,0,0,,Paris was pretty great,\Ndon't you think?
+Dialogue: 0,0:00:25.68,0:00:27.00,Default,,0,0,0,,Pafis?
+Dialogue: 0,0:00:27.08,0:00:29.04,Default,,0,0,0,,Once we made those\NBrotherhood of Evil freezicles.
+Dialogue: 0,0:00:29.52,0:00:31.24,Default,,0,0,0,,I've got to agree\Nwith Beast Boy.
+Dialogue: 0,0:00:31.32,0:00:33.68,Default,,0,0,0,,It sure is good to\Nfinally be back home.
+Dialogue: 0,0:00:33.76,0:00:36.24,Default,,0,0,0,,I, too, have missed our\Nglorious city.
+Dialogue: 0,0:00:36.32,0:00:37.88,Default,,0,0,0,,I cannot wait to rent\Nthe videos
+Dialogue: 0,0:00:37.96,0:00:40.68,Default,,0,0,0,,and feast on the worms\Nof sour gumminess.
+Dialogue: 0,0:00:44.56,0:00:47.04,Default,,0,0,0,,[sighs]\NThe worms are gone.
+Dialogue: 0,0:00:51.84,0:00:53.32,Default,,0,0,0,,Come on, Star.
+Dialogue: 0,0:00:53.40,0:00:55.44,Default,,0,0,0,,Mar|ene's candy store is\Njust around the corner.
+Dialogue: 0,0:00:55.52,0:00:58.12,Default,,0,0,0,,It's got the best peanut butter\Nsquares in town.
+Dialogue: 0,0:00:58.20,0:00:59.16,Default,,0,0,0,,Aah!
+Dialogue: 0,0:00:59.84,0:01:01.44,Default,,0,0,0,,My peanut butter\Nsquares are gone!
+Dialogue: 0,0:01:02.56,0:01:03.96,Default,,0,0,0,,[Cybwg]\NThe whole block is gone.
+Dialogue: 0,0:01:04.04,0:01:05.44,Default,,0,0,0,,They're building a\Nnew office complex.
+Dialogue: 0,0:01:06.00,0:01:07.40,Default,,0,0,0,,Things sure have changed.
+Dialogue: 0,0:01:07.48,0:01:09.44,Default,,0,0,0,,Guess we've been away\Nlonger than we thought.
+Dialogue: 0,0:01:09.52,0:01:10.88,Default,,0,0,0,,Where am I gonna\Nbuy my books?
+Dialogue: 0,0:01:11.36,0:01:13.44,Default,,0,0,0,,I don't remember\Nany bookstore.
+Dialogue: 0,0:01:13.52,0:01:16.00,Default,,0,0,0,,That's because\Nyou never bought a book.
+Dialogue: 0,0:01:16.40,0:01:17.68,Default,,0,0,0,,And the auto parts\Nshop that was next
+Dialogue: 0,0:01:17.76,0:01:19.04,Default,,0,0,0,,to the bookstore is gone too.
+Dialogue: 0,0:01:19.60,0:01:21.84,Default,,0,0,0,,[Beast Boy] I remember\Nthere used to be a toy shop
+Dialogue: 0,0:01:21.92,0:01:23.68,Default,,0,0,0,,or was it a barbershop?
+Dialogue: 0,0:01:23.76,0:01:26.68,Default,,0,0,0,,I distinctly remember it\Nwas some kind of shop.
+Dialogue: 0,0:01:26.76,0:01:28.24,Default,,0,0,0,,[Raven]\NThat narrows it down.
+Dialogue: 0,0:01:30.20,0:01:32.96,Default,,0,0,0,,And I remember A.J.'s music\Nstore was over there.
+Dialogue: 0,0:01:38.04,0:01:40.24,Default,,0,0,0,,I definitely don't remember\Nthat being there.
+Dialogue: 0,0:01:42.88,0:01:44.40,Default,,0,0,0,,Titans, go!
+Dialogue: 0,0:01:46.32,0:01:47.28,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:01:47.36,0:01:48.32,Default,,0,0,0,,Huh!
+Dialogue: 0,0:01:50.80,0:01:52.40,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:01:57.84,0:01:59.20,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:01:59.28,0:02:00.80,Default,,0,0,0,,Uh!
+Dialogue: 0,0:02:00.88,0:02:02.00,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:02:05.56,0:02:06.52,Default,,0,0,0,,Terra?
+Dialogue: 0,0:02:10.28,0:02:11.56,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:02:13.60,0:02:14.96,Default,,0,0,0,,{\i1}IJ' When there's trouble N'{\i0}
+Dialogue: 0,0:02:15.04,0:02:17.80,Default,,0,0,0,,{\i1}IJ' You know who to call N'{\i0}
+Dialogue: 0,0:02:17.88,0:02:18.92,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:02:19.00,0:02:20.48,Default,,0,0,0,,{\i1}IJ' From their tower IJ'{\i0}
+Dialogue: 0,0:02:20.56,0:02:23.60,Default,,0,0,0,,{\i1}IJ' They can see it all H'{\i0}
+Dialogue: 0,0:02:23.68,0:02:24.88,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:02:25.12,0:02:27.72,Default,,0,0,0,,{\i1}IJ' When there's evil\Non the attack N'{\i0}
+Dialogue: 0,0:02:27.80,0:02:30.48,Default,,0,0,0,,{\i1}IJ' You can rest knowing\Nthey got your back IJ'{\i0}
+Dialogue: 0,0:02:30.56,0:02:34.76,Default,,0,0,0,,{\i1}IJ' 'Cause when the world needs\Nheroes on patrol N{\i0}
+Dialogue: 0,0:02:34.84,0:02:37.08,Default,,0,0,0,,{\i1}N Teen Titans go IJ'{\i0}
+Dialogue: 0,0:02:38.80,0:02:42.76,Default,,0,0,0,,{\i1}IJ' With their super powers\Nthey unite N{\i0}
+Dialogue: 0,0:02:42.84,0:02:44.20,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:02:44.28,0:02:48.48,Default,,0,0,0,,{\i1}IJ' Never met a villain\Nthat they liked H'{\i0}
+Dialogue: 0,0:02:48.56,0:02:49.96,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:02:50.04,0:02:52.64,Default,,0,0,0,,{\i1}IJ' They've got the bad guys\Non the run N{\i0}
+Dialogue: 0,0:02:52.72,0:02:55.48,Default,,0,0,0,,{\i1}IJ' They'll never stop\Ntill thejob gets done N{\i0}
+Dialogue: 0,0:02:55.56,0:02:59.92,Default,,0,0,0,,{\i1}IJ' 'Cause when the world is\Nlosing all control IJ'{\i0}
+Dialogue: 0,0:03:00.01,0:03:01.81,Default,,0,0,0,,{\i1}N Teen Titans go IJ'{\i0}
+Dialogue: 0,0:03:03.76,0:03:05.72,Default,,0,0,0,,{\i1}IJ' One two three four go N'{\i0}
+Dialogue: 0,0:03:05.80,0:03:07.04,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:03:12.76,0:03:14.32,Default,,0,0,0,,Terra!
+Dialogue: 0,0:03:15.20,0:03:17.56,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:03:17.64,0:03:19.96,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:03:24.16,0:03:25.40,Default,,0,0,0,,Terra?
+Dialogue: 0,0:03:30.00,0:03:30.96,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:03:32.96,0:03:34.60,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:36.49,0:03:37.45,Default,,0,0,0,,[clangiflg]
+Dialogue: 0,0:03:39.88,0:03:40.84,Default,,0,0,0,,Gah!
+Dialogue: 0,0:03:41.96,0:03:43.20,Default,,0,0,0,,[bird screeching]
+Dialogue: 0,0:03:43.28,0:03:44.76,Default,,0,0,0,,[elephant trumpets]
+Dialogue: 0,0:03:55.20,0:03:56.56,Default,,0,0,0,,[banging]
+Dialogue: 0,0:03:58.32,0:03:59.96,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:04:00.04,0:04:01.16,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:04:09.08,0:04:10.20,Default,,0,0,0,,[splashing]
+Dialogue: 0,0:04:11.64,0:04:12.68,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:04:14.56,0:04:16.96,Default,,0,0,0,,[splashing]
+Dialogue: 0,0:04:18.04,0:04:20.36,Default,,0,0,0,,Why does it always\Nhave to be the sewer?
+Dialogue: 0,0:04:25.68,0:04:27.48,Default,,0,0,0,,There's only one way\NI'll know for sure.
+Dialogue: 0,0:04:37.40,0:04:39.56,Default,,0,0,0,,Hey, Terra,\Nit's me Beast Boy.
+Dialogue: 0,0:04:39.64,0:04:43.08,Default,,0,0,0,,Sorry, I haven't been here\Nin a while. Uh, how's it going?
+Dialogue: 0,0:04:43.16,0:04:44.44,Default,,0,0,0,,You're gonna think\Nthis is crazy
+Dialogue: 0,0:04:44.52,0:04:46.52,Default,,0,0,0,,but I thought I saw you today.
+Dialogue: 0,0:04:46.60,0:04:47.88,Default,,0,0,0,,I guess it wasn't you
+Dialogue: 0,0:04:47.96,0:04:50.92,Default,,0,0,0,,because you're still\Na statue and all.
+Dialogue: 0,0:04:51.00,0:04:52.60,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:04:55.00,0:04:57.40,Default,,0,0,0,,You're not still a statue!\NYou're alive!
+Dialogue: 0,0:05:02.96,0:05:05.80,Default,,0,0,0,,[Cs/berg] Ugh. Next time a\Ncreature goes down the sewer
+Dialogue: 0,0:05:05.88,0:05:07.52,Default,,0,0,0,,I say we just let it go.
+Dialogue: 0,0:05:07.60,0:05:09.32,Default,,0,0,0,,Beast Boy, where were you?
+Dialogue: 0,0:05:09.96,0:05:11.40,Default,,0,0,0,,You guys aren't\Ngonna believe this.
+Dialogue: 0,0:05:11.96,0:05:14.40,Default,,0,0,0,,You'd better have a good\Nreason for bailing on us.
+Dialogue: 0,0:05:14.48,0:05:16.76,Default,,0,0,0,,What was so important that\Nyou couldn't stay with the team?
+Dialogue: 0,0:05:16.84,0:05:18.92,Default,,0,0,0,,We could have used\Nyour assistance.
+Dialogue: 0,0:05:19.00,0:05:21.80,Default,,0,0,0,,Well, I saw Terra!
+Dialogue: 0,0:05:22.16,0:05:23.12,Default,,0,0,0,,- What?\N- When?
+Dialogue: 0,0:05:23.68,0:05:26.76,Default,,0,0,0,,I know. Isn't it great?\NI saw her downtown.
+Dialogue: 0,0:05:26.84,0:05:27.80,Default,,0,0,0,,What did she say?
+Dialogue: 0,0:05:28.56,0:05:30.28,Default,,0,0,0,,I didn't actually\Nget to talk to her.
+Dialogue: 0,0:05:30.36,0:05:32.36,Default,,0,0,0,,She was across the street,\Nand when the creature attacked
+Dialogue: 0,0:05:32.44,0:05:33.68,Default,,0,0,0,,she disappeared.
+Dialogue: 0,0:05:33.76,0:05:36.60,Default,,0,0,0,,- You sure it was her?\N- Oh, I'm totally sure.
+Dialogue: 0,0:05:36.68,0:05:39.04,Default,,0,0,0,,Maybe you just\Nthought you saw her.
+Dialogue: 0,0:05:39.92,0:05:42.56,Default,,0,0,0,,Sometimes you want to see\Nsomething that isn't there.
+Dialogue: 0,0:05:42.64,0:05:45.84,Default,,0,0,0,,I did see her. She was real,\Nand her statue is gone.
+Dialogue: 0,0:05:46.24,0:05:48.84,Default,,0,0,0,,How could it be?\NThe girl turned to stone.
+Dialogue: 0,0:05:48.92,0:05:51.20,Default,,0,0,0,,Perhaps one of\NRaven's spells?
+Dialogue: 0,0:05:51.28,0:05:53.36,Default,,0,0,0,,I tried everything I could.\NNothing worked.
+Dialogue: 0,0:05:53.84,0:05:56.88,Default,,0,0,0,,And none of my chemical analyses\Never led to an answer either.
+Dialogue: 0,0:05:56.96,0:05:58.28,Default,,0,0,0,,None of this is\Nmaking any sense.
+Dialogue: 0,0:05:58.68,0:06:00.48,Default,,0,0,0,,It doesn't have to make sense.
+Dialogue: 0,0:06:00.56,0:06:02.28,Default,,0,0,0,,Terra's back.\NThat's all that matters.
+Dialogue: 0,0:06:02.36,0:06:04.84,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:06:04.92,0:06:06.76,Default,,0,0,0,,It's the creature!\NWe'll talk about this later.
+Dialogue: 0,0:06:07.21,0:06:10.37,Default,,0,0,0,,You may not care about her,\Nbut Terra's out there somewhere
+Dialogue: 0,0:06:10.44,0:06:12.20,Default,,0,0,0,,and I'm gonna find her.
+Dialogue: 0,0:06:19.84,0:06:21.24,Default,,0,0,0,,[bird screeching]
+Dialogue: 0,0:06:29.88,0:06:32.68,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:06:48.36,0:06:50.16,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:06:50.24,0:06:51.40,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:58.09,0:06:59.21,Default,,0,0,0,,Can I help you?
+Dialogue: 0,0:07:00.88,0:07:02.24,Default,,0,0,0,,I'll take one for the road.
+Dialogue: 0,0:07:02.32,0:07:04.60,Default,,0,0,0,,Why you must be in a\Nhurry or something.
+Dialogue: 0,0:07:15.92,0:07:17.80,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:07:24.88,0:07:26.64,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:26.72,0:07:27.84,Default,,0,0,0,,[no audio]
+Dialogue: 0,0:07:29.92,0:07:32.56,Default,,0,0,0,,Hey, Terra, it's me Beast Boy.
+Dialogue: 0,0:07:33.76,0:07:36.36,Default,,0,0,0,,You know him?
+Dialogue: 0,0:07:36.44,0:07:37.56,Default,,0,0,0,,Ah!
+Dialogue: 0,0:07:39.28,0:07:40.24,Default,,0,0,0,,Terra, wait up!
+Dialogue: 0,0:07:56.52,0:07:57.88,Default,,0,0,0,,Sorry, you've got\Nthe wrong girl.
+Dialogue: 0,0:08:13.93,0:08:15.25,Default,,0,0,0,,You don't remember me?
+Dialogue: 0,0:08:15.48,0:08:17.56,Default,,0,0,0,,- Should I?\N- I'm Beast Boy.
+Dialogue: 0,0:08:18.44,0:08:20.68,Default,,0,0,0,,We used to hang out together.\NYou thought I was funny.
+Dialogue: 0,0:08:21.56,0:08:22.96,Default,,0,0,0,,[chuckling]
+Dialogue: 0,0:08:24.64,0:08:27.00,Default,,0,0,0,,Ha ha ha! See?\NI can still make you laugh.
+Dialogue: 0,0:08:27.96,0:08:30.04,Default,,0,0,0,,Like I said,\Nyou've got the wrong girl.
+Dialogue: 0,0:08:32.56,0:08:35.20,Default,,0,0,0,,Maybe if we just talk,\Nthen you'll remember.
+Dialogue: 0,0:08:35.28,0:08:36.32,Default,,0,0,0,,I've got to go.
+Dialogue: 0,0:08:36.40,0:08:38.44,Default,,0,0,0,,Just one pizza? I'm buying.
+Dialogue: 0,0:08:38.52,0:08:39.48,Default,,0,0,0,,What have you got to lose?
+Dialogue: 0,0:08:41.24,0:08:45.24,Default,,0,0,0,,- She's not interested.\N- Yeah. Get lost, brat boy.
+Dialogue: 0,0:08:45.32,0:08:46.60,Default,,0,0,0,,It's Beast Boy.
+Dialogue: 0,0:08:47.72,0:08:48.76,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:52.48,0:08:53.96,Default,,0,0,0,,Maybe one slice.
+Dialogue: 0,0:08:56.24,0:08:58.16,Default,,0,0,0,,Ah!
+Dialogue: 0,0:08:58.24,0:09:01.68,Default,,0,0,0,,Oh, great! I'll take you\Nto our favorite place.
+Dialogue: 0,0:09:01.76,0:09:03.44,Default,,0,0,0,,You sure you want\Nto go with this guy?
+Dialogue: 0,0:09:03.52,0:09:05.68,Default,,0,0,0,,It's okay.\NI'll see you tomorrow.
+Dialogue: 0,0:09:10.52,0:09:13.28,Default,,0,0,0,,I don't know what to scan for.\NBrick, metal, concrete?
+Dialogue: 0,0:09:13.36,0:09:14.64,Default,,0,0,0,,It could be anything.
+Dialogue: 0,0:09:16.40,0:09:18.24,Default,,0,0,0,,I'm not able to sense it either.
+Dialogue: 0,0:09:18.60,0:09:19.76,Default,,0,0,0,,I can't believe\NI'm gonna say this
+Dialogue: 0,0:09:19.84,0:09:21.80,Default,,0,0,0,,but I wish Beast Boy were here.
+Dialogue: 0,0:09:21.88,0:09:23.36,Default,,0,0,0,,Maybe he could follow the scent.
+Dialogue: 0,0:09:23.80,0:09:24.92,Default,,0,0,0,,We've just got\Nto keep looking.
+Dialogue: 0,0:09:26.92,0:09:28.96,Default,,0,0,0,,Iam concerned for Beast Boy.
+Dialogue: 0,0:09:29.04,0:09:31.36,Default,,0,0,0,,Do you think Terra\Ntruly has returned?
+Dialogue: 0,0:09:31.44,0:09:34.04,Default,,0,0,0,,- Anything's possible.\N- But how?
+Dialogue: 0,0:09:34.12,0:09:35.52,Default,,0,0,0,,Maybe she freed herself.
+Dialogue: 0,0:09:35.84,0:09:37.68,Default,,0,0,0,,Or there could have been an\Nearthquake while we were gone.
+Dialogue: 0,0:09:38.20,0:09:40.08,Default,,0,0,0,,Maybe the effect just wore off.
+Dialogue: 0,0:09:40.16,0:09:43.36,Default,,0,0,0,,If she is back,\Nwhy would she not locate us?
+Dialogue: 0,0:09:43.44,0:09:46.36,Default,,0,0,0,,Last time we saw her, she wasn't\Nexactly one of the good guys.
+Dialogue: 0,0:09:46.44,0:09:49.24,Default,,0,0,0,,Maybe she didn't\Nwant to be found.
+Dialogue: 0,0:09:49.32,0:09:50.44,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:09:58.08,0:10:01.24,Default,,0,0,0,,And then we pushed the brain\Nin the freezing machine.
+Dialogue: 0,0:10:01.32,0:10:02.60,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:10:02.68,0:10:06.16,Default,,0,0,0,,Brain freeze. That's funny.\NHa ha ha!
+Dialogue: 0,0:10:06.25,0:10:08.29,Default,,0,0,0,,Finally someone gets my joke.
+Dialogue: 0,0:10:11.28,0:10:13.44,Default,,0,0,0,,You haven't changed a bit,\NTerra.
+Dialogue: 0,0:10:16.28,0:10:17.32,Default,,0,0,0,,Why do you keep\Ncalling me that?
+Dialogue: 0,0:10:17.84,0:10:21.04,Default,,0,0,0,,- Because you are Terra.\N- What makes you so sure?
+Dialogue: 0,0:10:21.12,0:10:24.44,Default,,0,0,0,,You look like her, you talk\Nlike her, you laugh like her.
+Dialogue: 0,0:10:25.84,0:10:27.88,Default,,0,0,0,,Don't you remember\Nanything from before?
+Dialogue: 0,0:10:30.00,0:10:31.08,Default,,0,0,0,,Ijust remember high school.
+Dialogue: 0,0:10:31.64,0:10:34.60,Default,,0,0,0,,You used to live in the desert\Nbefore joining the Teen Titans.
+Dialogue: 0,0:10:36.24,0:10:37.80,Default,,0,0,0,,You couldn't control\Nyour powers at first.
+Dialogue: 0,0:10:40.40,0:10:44.24,Default,,0,0,0,,Then Slade helped you, and you\Nwanted to take over the city.
+Dialogue: 0,0:10:45.16,0:10:47.08,Default,,0,0,0,,{\i1}But in the end, you couldn't\Ngo through with it{\i0}
+Dialogue: 0,0:10:47.16,0:10:48.56,Default,,0,0,0,,{\i1}and you saved us all.{\i0}
+Dialogue: 0,0:10:51.96,0:10:53.12,Default,,0,0,0,,Why would you want to be\Nfriends with someone
+Dialogue: 0,0:10:53.20,0:10:54.16,Default,,0,0,0,,who was so much trouble?
+Dialogue: 0,0:10:54.76,0:10:56.56,Default,,0,0,0,,Because I know\Nwho she really is.
+Dialogue: 0,0:11:00.56,0:11:03.72,Default,,0,0,0,,One supreme pizza with extra\Nanchovies, hold the mushrooms.
+Dialogue: 0,0:11:04.04,0:11:06.24,Default,,0,0,0,,Just the way you like it.
+Dialogue: 0,0:11:06.32,0:11:08.96,Default,,0,0,0,,I don't like anchovies. I'm\Nallergic. I should get going.
+Dialogue: 0,0:11:09.72,0:11:11.72,Default,,0,0,0,,No, stay!\NI don't eat anchovies either.
+Dialogue: 0,0:11:11.80,0:11:13.04,Default,,0,0,0,,We'll get whatever you want.
+Dialogue: 0,0:11:13.36,0:11:14.44,Default,,0,0,0,,I've got a lot of homework
+Dialogue: 0,0:11:14.52,0:11:15.72,Default,,0,0,0,,and I need to get\Nto the computer lab.
+Dialogue: 0,0:11:16.28,0:11:18.28,Default,,0,0,0,,We've got an awesome\Ncomputer at the tower.
+Dialogue: 0,0:11:18.36,0:11:20.56,Default,,0,0,0,,You can work there.\NBe finished in half the time.
+Dialogue: 0,0:11:24.12,0:11:26.40,Default,,0,0,0,,Okay, but I've got to\Nbe home before dark.
+Dialogue: 0,0:11:26.56,0:11:27.52,Default,,0,0,0,,Okay.
+Dialogue: 0,0:11:35.80,0:11:38.56,Default,,0,0,0,,[Terra]\NWow. This is cool.
+Dialogue: 0,0:11:38.64,0:11:40.56,Default,,0,0,0,,[Beast Boy] This is where the Titans\Nget all their mission assignments.
+Dialogue: 0,0:11:40.64,0:11:42.16,Default,,0,0,0,,Over there is the kitchen
+Dialogue: 0,0:11:42.25,0:11:45.05,Default,,0,0,0,,and that's where\Nwe play video games. See?
+Dialogue: 0,0:11:45.13,0:11:46.81,Default,,0,0,0,,Must be nice to live here.
+Dialogue: 0,0:11:46.88,0:11:48.72,Default,,0,0,0,,You used to live here too.
+Dialogue: 0,0:11:48.80,0:11:51.24,Default,,0,0,0,,I think I would remember\Nliving in a place like this.
+Dialogue: 0,0:11:54.16,0:11:55.84,Default,,0,0,0,,Come on.\NI'll show you your room.
+Dialogue: 0,0:11:56.72,0:12:00.40,Default,,0,0,0,,Stars because you\Nlike to sleep outside.
+Dialogue: 0,0:12:00.49,0:12:02.85,Default,,0,0,0,,Not me. I hate camping out.\NToo many bugs.
+Dialogue: 0,0:12:12.01,0:12:14.77,Default,,0,0,0,,I made that for you.\NRemember, Terra?
+Dialogue: 0,0:12:15.56,0:12:18.52,Default,,0,0,0,,It's cute.\NListen, I've really got to go.
+Dialogue: 0,0:12:23.00,0:12:25.08,Default,,0,0,0,,Maybe your friend\Nis out there somewhere.
+Dialogue: 0,0:12:25.36,0:12:26.44,Default,,0,0,0,,I hope you find her.
+Dialogue: 0,0:12:26.52,0:12:27.48,Default,,0,0,0,,I already have.
+Dialogue: 0,0:12:31.00,0:12:32.16,Default,,0,0,0,,[splashing]
+Dialogue: 0,0:12:34.04,0:12:36.08,Default,,0,0,0,,- Beast Boy.\N- Come on.
+Dialogue: 0,0:12:36.16,0:12:39.44,Default,,0,0,0,,You've got to remember.\NSomething, anything.
+Dialogue: 0,0:12:46.08,0:12:47.68,Default,,0,0,0,,You can move the Earth.
+Dialogue: 0,0:12:48.12,0:12:49.24,Default,,0,0,0,,[splashing]
+Dialogue: 0,0:12:51.08,0:12:52.68,Default,,0,0,0,,Why did you do that?
+Dialogue: 0,0:12:53.64,0:12:55.32,Default,,0,0,0,,Terra, I'm sorry!
+Dialogue: 0,0:12:55.64,0:12:58.40,Default,,0,0,0,,[Beast Boy] Maybe you need more\Ntime to remember how to use your powers.
+Dialogue: 0,0:12:58.48,0:13:00.44,Default,,0,0,0,,Come back!\NI'll help you!
+Dialogue: 0,0:13:06.48,0:13:08.20,Default,,0,0,0,,[Cs/berg] Come out,\Ncome out, wherever you are.
+Dialogue: 0,0:13:11.88,0:13:12.92,Default,,0,0,0,,We'll never find it.
+Dialogue: 0,0:13:13.00,0:13:13.96,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:13:16.04,0:13:17.04,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:13:18.96,0:13:20.44,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:13:29.36,0:13:30.32,Default,,0,0,0,,[all]\NOh!
+Dialogue: 0,0:13:31.04,0:13:33.28,Default,,0,0,0,,[crickets chirping]
+Dialogue: 0,0:13:37.84,0:13:39.68,Default,,0,0,0,,How could she have\Nforgotten everything?
+Dialogue: 0,0:13:43.12,0:13:46.00,Default,,0,0,0,,There must be something I can\Nsay to help her remember.
+Dialogue: 0,0:13:46.09,0:13:48.25,Default,,0,0,0,,[Slade] Maybe she\Ndoesn't want to remember.
+Dialogue: 0,0:13:52.72,0:13:55.44,Default,,0,0,0,,Slade! I should have realized\Nyou were behind this.
+Dialogue: 0,0:13:55.52,0:13:56.96,Default,,0,0,0,,Why did you bring Terra back?
+Dialogue: 0,0:13:57.04,0:13:58.96,Default,,0,0,0,,I had nothing to do\Nwith her return.
+Dialogue: 0,0:13:59.44,0:14:01.84,Default,,0,0,0,,You did something\Nto take away her memory
+Dialogue: 0,0:14:01.92,0:14:03.12,Default,,0,0,0,,and you took away her powers.
+Dialogue: 0,0:14:03.52,0:14:05.32,Default,,0,0,0,,I did nothing, dear boy.
+Dialogue: 0,0:14:05.40,0:14:08.48,Default,,0,0,0,,If the girl does not remember\Nor does not use her powers
+Dialogue: 0,0:14:08.56,0:14:10.16,Default,,0,0,0,,it is because she chooses so.
+Dialogue: 0,0:14:10.48,0:14:12.40,Default,,0,0,0,,Why wouldn't Terra\Nwant to remember?
+Dialogue: 0,0:14:12.48,0:14:15.92,Default,,0,0,0,,She was a hero. She had\Nfriends. She saved all of us.
+Dialogue: 0,0:14:16.28,0:14:19.60,Default,,0,0,0,,Don't you see? She no longer\Nwants to remember you.
+Dialogue: 0,0:14:21.48,0:14:23.12,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:14:24.60,0:14:26.20,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:14:28.04,0:14:30.36,Default,,0,0,0,,[panting]
+Dialogue: 0,0:14:31.96,0:14:33.52,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:33.60,0:14:35.48,Default,,0,0,0,,I won't let you hurt her again!
+Dialogue: 0,0:14:35.56,0:14:37.32,Default,,0,0,0,,You're the one\Nwho is hurting her.
+Dialogue: 0,0:14:37.40,0:14:38.84,Default,,0,0,0,,Let her go.
+Dialogue: 0,0:14:40.00,0:14:42.72,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:43.60,0:14:44.80,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:14:46.08,0:14:47.20,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:14:48.68,0:14:49.68,Default,,0,0,0,,[growling]
+Dialogue: 0,0:14:51.72,0:14:52.96,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:14:55.96,0:14:58.72,Default,,0,0,0,,[Slade] Face it. She doesn't\Nwant to see you anymore.
+Dialogue: 0,0:15:00.60,0:15:02.44,Default,,0,0,0,,Leave Terra alone.
+Dialogue: 0,0:15:06.56,0:15:07.76,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:15:11.68,0:15:12.88,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:15:13.56,0:15:16.36,Default,,0,0,0,,[Qrowls]
+Dialogue: 0,0:15:17.12,0:15:19.44,Default,,0,0,0,,[Slade grunts]
+Dialogue: 0,0:15:19.76,0:15:21.04,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:15:22.16,0:15:23.28,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:15:23.36,0:15:24.40,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:27.40,0:15:29.56,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:15:29.84,0:15:32.56,Default,,0,0,0,,[Slade groans]
+Dialogue: 0,0:15:36.20,0:15:37.64,Default,,0,0,0,,Aah!
+Dialogue: 0,0:15:40.68,0:15:43.00,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:15:44.36,0:15:45.76,Default,,0,0,0,,[panting]
+Dialogue: 0,0:15:50.00,0:15:52.60,Default,,0,0,0,,She doesn't want\Nto see you anymore.
+Dialogue: 0,0:15:52.68,0:15:55.72,Default,,0,0,0,,She doesn't want\Nto see you anymore.
+Dialogue: 0,0:15:55.80,0:15:58.00,Default,,0,0,0,,She doesn't want\Nto see you anymore.
+Dialogue: 0,0:16:02.00,0:16:03.56,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:16:09.44,0:16:11.36,Default,,0,0,0,,Where is she?\NI need to talk to her.
+Dialogue: 0,0:16:14.36,0:16:15.68,Default,,0,0,0,,Terra, wait!
+Dialogue: 0,0:16:17.60,0:16:19.16,Default,,0,0,0,,I'm sorry about yesterday.
+Dialogue: 0,0:16:19.24,0:16:21.32,Default,,0,0,0,,I'm gonna be late for biology.
+Dialogue: 0,0:16:30.60,0:16:34.88,Default,,0,0,0,,[grunts] Every time we catch up\Nto it, it vanishes before our eyes.
+Dialogue: 0,0:16:34.96,0:16:36.76,Default,,0,0,0,,Are we just supposed to\Nwait for it to reappear?
+Dialogue: 0,0:16:37.16,0:16:39.36,Default,,0,0,0,,This thing is out to\Ndestroy everything.
+Dialogue: 0,0:16:39.44,0:16:41.76,Default,,0,0,0,,It's not stopping,\Nand neither are we.
+Dialogue: 0,0:16:41.84,0:16:43.12,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:16:43.96,0:16:45.44,Default,,0,0,0,,There it is!
+Dialogue: 0,0:16:47.40,0:16:48.36,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:16:53.92,0:16:55.20,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:16:58.60,0:16:59.76,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:17:05.12,0:17:06.88,Default,,0,0,0,,Not so fast.
+Dialogue: 0,0:17:22.96,0:17:24.24,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:17:27.60,0:17:29.60,Default,,0,0,0,,There's nowhere\Nfor you to hide!
+Dialogue: 0,0:17:32.40,0:17:35.20,Default,,0,0,0,,[clock ticking]
+Dialogue: 0,0:17:42.60,0:17:44.12,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:17:46.09,0:17:48.05,Default,,0,0,0,,Are you gonna keep\Nrunning away from me?
+Dialogue: 0,0:17:48.12,0:17:49.80,Default,,0,0,0,,I'm not running\Nfrom anything.
+Dialogue: 0,0:17:49.88,0:17:51.28,Default,,0,0,0,,Go home.
+Dialogue: 0,0:17:51.36,0:17:53.12,Default,,0,0,0,,Not until you talk to me.
+Dialogue: 0,0:17:53.20,0:17:54.56,Default,,0,0,0,,You can't keep following me.
+Dialogue: 0,0:17:54.64,0:17:55.64,Default,,0,0,0,,WhY not?
+Dialogue: 0,0:17:55.88,0:17:58.20,Default,,0,0,0,,It's the girls locker room.
+Dialogue: 0,0:18:02.04,0:18:03.60,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:05.29,0:18:06.77,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:13.76,0:18:15.12,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:15.72,0:18:17.04,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:19.80,0:18:21.56,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:24.00,0:18:26.64,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:18:26.72,0:18:28.40,Default,,0,0,0,,Hey, Starfire, a little help!
+Dialogue: 0,0:18:28.48,0:18:29.76,Default,,0,0,0,,Get me down from here!
+Dialogue: 0,0:18:31.56,0:18:33.24,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:40.48,0:18:41.72,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:43.69,0:18:44.97,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:18:45.04,0:18:46.20,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:48.64,0:18:49.92,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:18:57.96,0:18:59.28,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:19:16.84,0:19:17.80,Default,,0,0,0,,Phew!
+Dialogue: 0,0:19:21.24,0:19:22.48,Default,,0,0,0,,We need Beast Boy.
+Dialogue: 0,0:19:28.36,0:19:29.56,Default,,0,0,0,,Hey, want to go out sometime?
+Dialogue: 0,0:19:29.64,0:19:31.16,Default,,0,0,0,,My dad said I could\Nborrow his car.
+Dialogue: 0,0:19:37.24,0:19:38.52,Default,,0,0,0,,[alarm ringing]
+Dialogue: 0,0:19:38.60,0:19:39.56,Default,,0,0,0,,Oh, I'm awake.
+Dialogue: 0,0:19:39.64,0:19:40.92,Default,,0,0,0,,[all]
+Dialogue: 0,0:19:41.00,0:19:42.44,Default,,0,0,0,,[Terra]\NGo outside.
+Dialogue: 0,0:19:42.52,0:19:43.52,Default,,0,0,0,,[Beast Boy]\NSo you're talking to me now?
+Dialogue: 0,0:19:44.12,0:19:45.44,Default,,0,0,0,,Shh!
+Dialogue: 0,0:19:45.76,0:19:48.08,Default,,0,0,0,,You're gonna get me in\Ntrouble. Go outside.
+Dialogue: 0,0:19:48.16,0:19:49.48,Default,,0,0,0,,Not unless you come with me.
+Dialogue: 0,0:19:50.92,0:19:51.88,Default,,0,0,0,,[cracking]
+Dialogue: 0,0:20:01.32,0:20:02.48,Default,,0,0,0,,Okay, you've got two minutes.
+Dialogue: 0,0:20:02.96,0:20:05.12,Default,,0,0,0,,Maybe you don't remember,\Nbut I do.
+Dialogue: 0,0:20:05.72,0:20:07.76,Default,,0,0,0,,You're my friend.\NYou're a Teen Titan.
+Dialogue: 0,0:20:08.96,0:20:09.92,Default,,0,0,0,,You're wrong.
+Dialogue: 0,0:20:10.40,0:20:11.52,Default,,0,0,0,,You don't belong here, Terra.
+Dialogue: 0,0:20:12.16,0:20:14.20,Default,,0,0,0,,Stop calling me that.
+Dialogue: 0,0:20:14.80,0:20:17.44,Default,,0,0,0,,- It's who you are.\N- What do you want from me?
+Dialogue: 0,0:20:17.88,0:20:20.28,Default,,0,0,0,,[Beast Boy] Why can't things\Njust go back to the way they were?
+Dialogue: 0,0:20:20.36,0:20:21.76,Default,,0,0,0,,You were so happy then.
+Dialogue: 0,0:20:23.92,0:20:25.64,Default,,0,0,0,,Things were never\Nthe way you remember.
+Dialogue: 0,0:20:25.72,0:20:26.72,Default,,0,0,0,,Now just leave me alone.
+Dialogue: 0,0:20:27.68,0:20:30.08,Default,,0,0,0,,Here, take this.\NIn case you're in trouble.
+Dialogue: 0,0:20:30.60,0:20:33.92,Default,,0,0,0,,In case you need me,\Nyou can call me anytime.
+Dialogue: 0,0:20:34.00,0:20:35.04,Default,,0,0,0,,I don't need it.
+Dialogue: 0,0:20:35.12,0:20:36.16,Default,,0,0,0,,But..
+Dialogue: 0,0:20:36.24,0:20:37.36,Default,,0,0,0,,Time's up.
+Dialogue: 0,0:20:37.72,0:20:38.88,Default,,0,0,0,,Terra.
+Dialogue: 0,0:20:40.88,0:20:42.00,Default,,0,0,0,,Things change, Beast Boy.
+Dialogue: 0,0:20:43.24,0:20:44.80,Default,,0,0,0,,The girl you want me\Nto be is just a memory.
+Dialogue: 0,0:20:51.37,0:20:52.49,Default,,0,0,0,,[Robin on intercom]\NCome in, Beast Boy!
+Dialogue: 0,0:20:52.68,0:20:54.00,Default,,0,0,0,,{\i1}We need your help.{\i0}
+Dialogue: 0,0:20:56.17,0:20:57.45,Default,,0,0,0,,Come with me.
+Dialogue: 0,0:20:59.96,0:21:02.16,Default,,0,0,0,,You go. You're the Teen Titan.
+Dialogue: 0,0:21:02.24,0:21:04.96,Default,,0,0,0,,It's who you are.\NThat's not me.
+Dialogue: 0,0:21:05.04,0:21:06.52,Default,,0,0,0,,I'm not a hero.
+Dialogue: 0,0:21:06.60,0:21:08.36,Default,,0,0,0,,I'm not out to save the world.
+Dialogue: 0,0:21:08.44,0:21:10.40,Default,,0,0,0,,I'm just a girl\Nwith a geometry test next period
+Dialogue: 0,0:21:10.48,0:21:11.56,Default,,0,0,0,,and I haven't studied.
+Dialogue: 0,0:21:11.64,0:21:13.68,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:21:27.60,0:21:31.36,Default,,0,0,0,,Beast Boy to Robin.\NI'm on my way. Over.
+Dialogue: 0,0:21:38.48,0:21:41.28,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:21:49.48,0:21:52.44,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:52.52,0:21:55.32,Default,,0,0,0,,{\i1}IJ' Teen Titans let's go N'{\i0}
+Dialogue: 0,0:21:55.40,0:21:58.08,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:58.16,0:22:00.72,Default,,0,0,0,,{\i1}IJ' Teen Titans let's go N'{\i0}
+Dialogue: 0,0:22:00.80,0:22:03.64,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:22:03.72,0:22:06.40,Default,,0,0,0,,{\i1}IJ' Teen Titans let's go N'{\i0}
